@@ -6,11 +6,26 @@
 
 One line of plain text: the cat's name, and why it is called that.
 
+## The entry
+
+> His name is Chairman Meow, because he sits on every important document, approves nothing, and still expects dinner on time.
+
+The joke is a one-line portrait of a cat who behaves like a chairman of the board: he occupies the paperwork, contributes no decisions, and still demands to be fed on schedule. The name plays on "chairman of the board": the cat chairs every meeting simply by sitting on the papers.
+
 ## Run it
 
 ```sh
 python3 main.py
 ```
+
+It prints the entry line from `entry.txt`. The program exits with an error if `entry.txt` is empty, so a blank entry can never pass as a submission.
+
+## Files
+
+- `entry.txt` — the entry, one line.
+- `main.py` — prints `entry.txt`, and refuses to print an empty file.
+- `transcripts.md` — how the entry was written, and which sessions wrote it.
+- `LICENSE` — MIT.
 
 ---
 
